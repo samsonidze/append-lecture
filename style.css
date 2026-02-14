@@ -1,0 +1,26 @@
+.purple {
+  background-color: purple;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid black;
+}
+
+.centered {
+  text-align: center;
+}
+
+.main {
+  background-color: red;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.second-div {
+  padding: 20px;
+  background-color: green;
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
